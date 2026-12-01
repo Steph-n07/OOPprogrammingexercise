@@ -6,29 +6,29 @@ public class Main {
 
         Scanner input = new Scanner(System.in);
 
-        // Welcome message
+    
         System.out.println("================================");
         System.out.println("     STUDENT GRADE CALCULATOR");
         System.out.println("================================");
 
-        // Get student information
+        
         System.out.print("Enter student name: ");
         String name = input.nextLine();
 
         System.out.print("Enter your course: ");
         String course = input.nextLine();
 
-        // Get marks
+        
         System.out.print("Enter assignment mark (out of 100): ");
         double assignment = input.nextDouble();
 
         System.out.print("Enter exam mark (out of 100): ");
         double exam = input.nextDouble();
 
-        // Calculate average
+        
         double average = (assignment + exam) / 2;
 
-        // Determine grade
+        
         char grade;
 
         if (average >= 80) {
@@ -43,7 +43,7 @@ public class Main {
             grade = 'F';
         }
 
-        // Display results
+        
         System.out.println("\n================================");
         System.out.println("         STUDENT REPORT");
         System.out.println("================================");
